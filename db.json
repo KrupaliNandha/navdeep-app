@@ -1,0 +1,37 @@
+{
+  "orders": [
+    {
+      "id": "1767791498140",
+      "items": [
+        {
+          "id": 5,
+          "name": "16MM Rain Pipe",
+          "img": "/img/Mega-RainPipe-1.png",
+          "route": "/rainpipe16MM",
+          "price": "45",
+          "MRP": "70",
+          "qty": 1
+        }
+      ],
+      "address": {
+        "name": "krupali",
+        "phone": "1231231233",
+        "house": "sdfsfs",
+        "area": "sdfsdfsdf",
+        "city": "Rajkot",
+        "state": "Gujarat",
+        "pincode": "360004"
+      },
+      "payment": {
+        "method": "cod",
+        "status": "pending"
+      },
+      "summary": {
+        "basePrice": 45,
+        "discount": 1,
+        "finalPrice": 44
+      },
+      "createdAt": "2026-01-07T13:11:38.140Z"
+    }
+  ]
+}
